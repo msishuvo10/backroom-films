@@ -1,0 +1,1 @@
+import{t}from"./jsx-runtime-DUweLbbH.js";var e=t(),n=()=>e.jsxs(`svg`,{viewBox:`0 0 100 78`,"aria-hidden":`true`,children:[e.jsx(`path`,{className:`arm`,d:`M0 78V50q0-9 8-9t8 9v28zM84 78V50q0-9 8-9t8 9v28z`}),e.jsx(`path`,{className:`seat`,d:`M12 78V24Q12 3 34 3h32q22 0 22 21v54z`})]});export{n as t};

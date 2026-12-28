@@ -1,1 +1,0 @@
-export{t as addProject,n as complete,r as edit,i as editScene,a as editShot,o as flush,s as goShot,c as load,l as newBoard,u as newObject,d as newProject,f as newScene,p as newShot,m as openProject,h as projectOf,g as redo,_ as removeProject,v as say,y as sceneOf,b as setTitle,x as shotCode,S as shotOf,C as uid,w as undo,T as useStore}from"./store-BEGBo1kc.js";

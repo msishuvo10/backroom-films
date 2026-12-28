@@ -1,0 +1,1 @@
+export{t as TakeDialog,r as VERDICT,n as default}from"./Takes-BXnnvsOh.js";
